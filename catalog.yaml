@@ -24,6 +24,16 @@ starters:
     dev: pnpm dev
     docker: false
     description: Website with a blog in Astro, with Markdown, SEO, and no JavaScript by default
+  - name: monorepo-react-hono-starter
+    repo: https://github.com/opikdev/monorepo-react-hono-starter
+    version: v0.1.0
+    type: starter
+    kind: monorepo
+    language: typescript
+    install: pnpm install
+    dev: pnpm dev
+    docker: false
+    description: React web app and Hono API in one repo, with shared types, Postgres, and auth
   - name: api-hono-starter
     repo: https://github.com/opikdev/api-hono-starter
     version: v0.6.1
