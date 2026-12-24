@@ -24,6 +24,16 @@ starters:
     dev: pnpm dev
     docker: false
     description: SaaS app in Next.js with accounts, teams, and Stripe subscriptions
+  - name: mobile-expo-starter
+    repo: https://github.com/opikdev/mobile-expo-starter
+    version: v0.1.0
+    type: starter
+    kind: mobile
+    language: typescript
+    install: pnpm install
+    dev: pnpm dev
+    docker: false
+    description: iOS and Android app in Expo with accounts and a sample API
   - name: site-astro-starter
     repo: https://github.com/opikdev/site-astro-starter
     version: v0.1.0

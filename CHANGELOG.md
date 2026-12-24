@@ -6,6 +6,7 @@ All notable changes to this repo are recorded here. The format follows [Keep a C
 
 ### Added
 
+- `mobile-expo-starter` v0.1.0 in the catalog.
 - `saas-nextjs-starter` v0.1.0 in the catalog.
 - `monorepo-react-hono-starter` v0.1.1 in the catalog.
 - `site-astro-starter` v0.1.0 in the catalog.
