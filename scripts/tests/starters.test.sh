@@ -7,6 +7,7 @@ cat >"$sandbox/bin/pik" <<'STUB'
 #!/usr/bin/env bash
 [[ $2 != broken-starter ]] || exit 1
 mkdir -p "$3"
+[[ $1 != new ]] || { git -C "$3" init --quiet && echo one >"$3/lockfile"; }
 STUB
 cat >"$sandbox/bin/curl" <<'STUB'
 #!/usr/bin/env bash
@@ -33,6 +34,7 @@ starters:
     type: starter
     kind: broken
     language: typescript
+    install: "true"
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -42,6 +44,17 @@ starters:
     type: starter
     kind: failing
     language: typescript
+    install: "true"
+    dev: pnpm dev
+    docker: false
+    description: A test entry for the catalog
+  - name: changing-starter
+    repo: https://github.com/opikdev/changing-starter
+    version: v1.0.0
+    type: starter
+    kind: changing
+    language: typescript
+    install: echo two >lockfile
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -51,6 +64,7 @@ starters:
     type: starter
     kind: unreleased
     language: typescript
+    install: "true"
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -60,6 +74,7 @@ starters:
     type: starter
     kind: good
     language: typescript
+    install: "true"
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -72,9 +87,13 @@ check_starters() {
 }
 
 check_starters && fail 'failing entries passed'
-[[ $(<"$sandbox/stderr") == *'Checks failed for: broken-starter failing-starter'* ]] ||
+[[ $(<"$sandbox/stderr") == *'Checks failed for: broken-starter failing-starter changing-starter'* ]] ||
   fail "got \"$(<"$sandbox/stderr")\""
 pass 'fails and names every entry that failed to generate or check'
+
+[[ $(<"$sandbox/stderr") == *'changing-starter: "echo two >lockfile" changed files: lockfile'* ]] ||
+  fail "got \"$(<"$sandbox/stderr")\""
+pass 'fails when the install command changes files'
 
 [[ $(<"$CHECK_LOG") == $'with-some-addon\nrenamed-good-starter' ]] || fail "checks ran in: $(<"$CHECK_LOG")"
 pass 'runs the checks of the entries after a failed one'

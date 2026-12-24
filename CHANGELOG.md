@@ -6,6 +6,7 @@ All notable changes to this repo are recorded here. The format follows [Keep a C
 
 ### Added
 
+- `install` for each starter in `catalog.yaml`: the command that installs packages in a new copy of a project. The `Starters` workflow runs it and fails if it changes any files. See [Catalog format](docs/catalog.md).
 - `fullstack-nextjs-starter` v0.1.0 in the catalog.
 - `kind`, `language`, `dev`, `docker`, and an optional `preview` for each starter in `catalog.yaml`, so tools can offer starters and run new projects. See [Catalog format](docs/catalog.md).
 - `spa-react-starter` v0.1.0 in the catalog.
