@@ -6,6 +6,7 @@ All notable changes to this repo are recorded here. The format follows [Keep a C
 
 ### Added
 
+- `fullstack-nextjs-starter` v0.1.0 in the catalog.
 - `kind`, `language`, `dev`, `docker`, and an optional `preview` for each starter in `catalog.yaml`, so tools can offer starters and run new projects. See [Catalog format](docs/catalog.md).
 - `spa-react-starter` v0.1.0 in the catalog.
 - [Independent starters](docs/repo-standards.md#independent-starters): starters depend on documented contracts and URL settings, never on another starter.
