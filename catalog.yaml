@@ -4,6 +4,15 @@ starters:
     version: v0.3.0
     type: addon
     description: Project map, agent skills, and enforced checks for any repo
+  - name: fullstack-nextjs-starter
+    repo: https://github.com/opikdev/fullstack-nextjs-starter
+    version: v0.1.0
+    type: starter
+    kind: fullstack
+    language: typescript
+    dev: pnpm dev
+    docker: false
+    description: Next.js app with accounts, Drizzle, Postgres, email, and shadcn/ui
   - name: api-hono-starter
     repo: https://github.com/opikdev/api-hono-starter
     version: v0.6.1

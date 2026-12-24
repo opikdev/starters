@@ -13,6 +13,7 @@ Each is a separate repo with its own CI and releases. Create a project from a st
 | Name | Type | Version | What you get |
 |---|---|---|---|
 | [agent-harness](https://github.com/opikdev/agent-harness) | addon | v0.3.0 | Project map, agent skills, and enforced checks for any repo |
+| [fullstack-nextjs-starter](https://github.com/opikdev/fullstack-nextjs-starter) | starter | v0.1.0 | Next.js app with accounts, Drizzle, Postgres, email, and shadcn/ui |
 | [api-hono-starter](https://github.com/opikdev/api-hono-starter) | starter | v0.6.1 | TypeScript API with Hono, Drizzle, Postgres, OpenAPI, and auth |
 | [mcp-server-ts-starter](https://github.com/opikdev/mcp-server-ts-starter) | starter | v0.4.2 | MCP server in TypeScript with stdio, HTTP, OAuth, and tool tests |
 | [api-go-starter](https://github.com/opikdev/api-go-starter) | starter | v0.4.1 | Go API with net/http, contract-first OpenAPI, sqlc, Postgres, and auth |
