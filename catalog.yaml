@@ -6,7 +6,7 @@ starters:
     description: Project map, agent skills, and enforced checks for any repo
   - name: api-hono-starter
     repo: https://github.com/opikdev/api-hono-starter
-    version: v0.6.0
+    version: v0.6.1
     type: starter
     kind: api
     language: typescript
