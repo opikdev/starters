@@ -14,6 +14,16 @@ starters:
     dev: pnpm dev
     docker: false
     description: Next.js app with accounts, Drizzle, Postgres, email, and shadcn/ui
+  - name: site-astro-starter
+    repo: https://github.com/opikdev/site-astro-starter
+    version: v0.1.0
+    type: starter
+    kind: site
+    language: typescript
+    install: pnpm install
+    dev: pnpm dev
+    docker: false
+    description: Website with a blog in Astro, with Markdown, SEO, and no JavaScript by default
   - name: api-hono-starter
     repo: https://github.com/opikdev/api-hono-starter
     version: v0.6.1
