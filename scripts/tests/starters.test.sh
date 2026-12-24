@@ -31,21 +31,37 @@ starters:
     repo: https://github.com/opikdev/broken-starter
     version: v1.0.0
     type: starter
+    kind: broken
+    language: typescript
+    dev: pnpm dev
+    docker: false
     description: A test entry for the catalog
   - name: failing-starter
     repo: https://github.com/opikdev/failing-starter
     version: v1.0.0
     type: starter
+    kind: failing
+    language: typescript
+    dev: pnpm dev
+    docker: false
     description: A test entry for the catalog
   - name: unreleased-starter
     repo: https://github.com/opikdev/unreleased-starter
     version: null
     type: starter
+    kind: unreleased
+    language: typescript
+    dev: pnpm dev
+    docker: false
     description: A test entry for the catalog
   - name: good-starter
     repo: https://github.com/opikdev/good-starter
     version: v1.0.0
     type: starter
+    kind: good
+    language: typescript
+    dev: pnpm dev
+    docker: false
     description: A test entry for the catalog
 YAML
 

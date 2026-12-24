@@ -34,6 +34,26 @@ for ((i = 0; i < count; i++)); do
   if [[ $description == null || ${#description} -lt 10 || ${#description} -gt 120 ]]; then
     fail "$name: description must be 10–120 characters"
   fi
+
+  # Only starters carry these. pik reports them, and tools such as Ferro use them to pick and run one.
+  kind=$(yq ".starters[$i].kind" "$catalog")
+  language=$(yq ".starters[$i].language" "$catalog")
+  dev=$(yq ".starters[$i].dev" "$catalog")
+  docker=$(yq ".starters[$i].docker" "$catalog")
+  preview=$(yq ".starters[$i].preview" "$catalog")
+  if [[ $type == addon ]]; then
+    if [[ $kind$language$dev$docker$preview != nullnullnullnullnull ]]; then
+      fail "$name: kind, language, dev, docker, and preview are only for starters"
+    fi
+    continue
+  fi
+  [[ $kind != null && $name == "$kind"-* ]] || fail "$name: kind \"$kind\" must be the start of the name"
+  [[ $language =~ ^(typescript|python|go)$ ]] || fail "$name: language \"$language\" must be typescript, python, or go"
+  [[ $dev != null && -n $dev && $dev != *$'\n'* ]] || fail "$name: dev must be one command"
+  [[ $(yq ".starters[$i].docker | tag" "$catalog") == '!!bool' ]] || fail "$name: docker must be true or false"
+  if [[ $preview != null && ! $preview =~ ^https://[^[:space:]]+\.(png|webp)$ ]]; then
+    fail "$name: preview must be an https link to a .png or .webp image"
+  fi
 done
 
 if [[ $(yq '.tools // [] | tag' "$catalog") != '!!seq' ]]; then
