@@ -6,12 +6,12 @@ starters:
     description: Project map, agent skills, and enforced checks for any repo
   - name: api-hono-starter
     repo: https://github.com/opikdev/api-hono-starter
-    version: v0.5.1
+    version: v0.6.1
     type: starter
     kind: api
     language: typescript
-    dev: docker compose up --build --wait api
-    docker: true
+    dev: pnpm dev
+    docker: false
     description: TypeScript API with Hono, Drizzle, Postgres, OpenAPI, and auth
   - name: mcp-server-ts-starter
     repo: https://github.com/opikdev/mcp-server-ts-starter
