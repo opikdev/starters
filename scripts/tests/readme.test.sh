@@ -11,6 +11,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: A demo starter for this test

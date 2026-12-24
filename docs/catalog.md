@@ -10,8 +10,9 @@ starters:
     type: starter
     kind: api
     language: typescript
-    dev: docker compose up --build --wait api
-    docker: true
+    install: pnpm install
+    dev: pnpm dev
+    docker: false
     description: TypeScript API with Hono, Drizzle, Postgres, OpenAPI, and auth
 ```
 
@@ -23,6 +24,7 @@ starters:
 | `type` | string | `starter` for `*-starter` repos, which `pik new` creates projects from. `addon` for the rest |
 | `kind` | string | Starters only. A kind from [Starter kinds](add-a-starter.md#starter-kinds), and the start of `name` |
 | `language` | string | Starters only. `typescript`, `python`, or `go` |
+| `install` | string | Starters only. The command that installs packages in a new copy of a project, such as a Git worktree. It must change no tracked files, because it runs many times. The `setup` in `pik.yaml` runs once, when the project is created |
 | `dev` | string | Starters only. The one command that starts a new project, with no other setup, at the pinned version |
 | `docker` | boolean | Starters only. Whether `dev` needs Docker |
 | `preview` | string | Starters only, optional. An `https` link to a `.png` or `.webp` screenshot |
@@ -30,7 +32,7 @@ starters:
 
 A starter must have a [`pik.yaml`](https://github.com/opikdev/pik/blob/main/docs/pik-yaml.md) at the pinned tag, because `pik new` and `scripts/check-starters.sh` read it.
 
-`pik list --json` includes these fields, so tools can offer a choice of starters and run the new project. They describe the pinned version, so check `dev` and `docker` each time you change `version`.
+`pik list --json` includes these fields, except `install`, so tools can offer a choice of starters and run the new project. They describe the pinned version, so check `install`, `dev`, and `docker` each time you change `version`.
 
 After changing `catalog.yaml`, run `scripts/render-starters.sh --write` to update the starter table in the README. `scripts/check.sh` fails until you do. Record the change in `CHANGELOG.md` too, because CI fails a pull request that changes the catalog without it.
 

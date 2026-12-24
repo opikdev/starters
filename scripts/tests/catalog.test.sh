@@ -38,6 +38,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -51,6 +52,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     preview: https://example.com/shot.png
@@ -65,6 +67,7 @@ starters:
     type: starter
     kind: spa
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -78,6 +81,7 @@ starters:
     type: starter
     kind: api
     language: blood
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -91,7 +95,21 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: null
+    docker: false
+    description: A test entry for the catalog
+YAML
+
+expect_invalid 'a missing install command' 'install must be one command' <<'YAML'
+starters:
+  - name: api-hono-starter
+    repo: https://github.com/opikdev/api-hono-starter
+    version: v1.0.0
+    type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
     docker: false
     description: A test entry for the catalog
 YAML
@@ -104,6 +122,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: sometimes
     description: A test entry for the catalog
@@ -117,6 +136,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     preview: http://example.com/shot.png
@@ -129,6 +149,7 @@ starters:
     repo: https://github.com/opikdev/agent-harness
     version: v1.0.0
     type: addon
+    install: pnpm install
     dev: pnpm dev
     description: A test entry for the catalog
 YAML
@@ -186,6 +207,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -198,6 +220,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -211,6 +234,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: A test entry for the catalog
@@ -280,6 +304,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: A starter used in this test

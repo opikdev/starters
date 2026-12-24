@@ -20,7 +20,7 @@ for name in "$@"; do
 done
 
 check_entry() {
-  local i=$1 name type version repo project manifest checks check j
+  local i=$1 name type version repo project manifest checks check install changes j
   name=$(yq ".starters[$i].name" "$catalog")
   type=$(yq ".starters[$i].type" "$catalog")
   version=$(yq ".starters[$i].version" "$catalog")
@@ -41,6 +41,17 @@ check_entry() {
     # A different folder name makes pik rename the project, so the check covers every replacement.
     project="$workdir/renamed-$name"
     "$pik" new "$name" "$project" --catalog "$catalog" --set owner=check --yes
+
+    # Tools run install in every new copy of a project, so it must work there and change no files.
+    install=$(yq ".starters[$i].install" "$catalog")
+    echo "-- $install"
+    git -C "$project" add --all
+    (cd "$project" && sh -c "$install")
+    changes=$(git -C "$project" diff --name-only)
+    if [[ -n $changes ]]; then
+      echo "$name: \"$install\" changed files: $changes" >&2
+      return 1
+    fi
   fi
 
   manifest=$(curl -fsSL --retry 3 --connect-timeout 10 "https://raw.githubusercontent.com/${repo#https://github.com/}/$version/pik.yaml")

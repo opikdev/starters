@@ -10,6 +10,7 @@ starters:
     type: starter
     kind: fullstack
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: Next.js app with accounts, Drizzle, Postgres, email, and shadcn/ui
@@ -19,6 +20,7 @@ starters:
     type: starter
     kind: api
     language: typescript
+    install: pnpm install
     dev: pnpm dev
     docker: false
     description: TypeScript API with Hono, Drizzle, Postgres, OpenAPI, and auth
@@ -28,6 +30,7 @@ starters:
     type: starter
     kind: mcp-server
     language: typescript
+    install: pnpm install
     dev: pnpm inspect
     docker: false
     description: MCP server in TypeScript with stdio, HTTP, OAuth, and tool tests
@@ -37,6 +40,7 @@ starters:
     type: starter
     kind: api
     language: go
+    install: go mod download
     dev: docker compose up --build --wait api
     docker: true
     description: Go API with net/http, contract-first OpenAPI, sqlc, Postgres, and auth
@@ -46,6 +50,7 @@ starters:
     type: starter
     kind: mcp-server
     language: python
+    install: uv sync
     dev: make inspect
     docker: false
     description: MCP server in Python with stdio, HTTP, OAuth, and tool tests
@@ -55,6 +60,7 @@ starters:
     type: starter
     kind: api
     language: python
+    install: uv sync
     dev: docker compose up --build --wait api worker
     docker: true
     description: Python API with FastAPI, SQLAlchemy, Postgres, background jobs, and auth
@@ -64,6 +70,7 @@ starters:
     type: starter
     kind: ai-agent
     language: typescript
+    install: pnpm install
     dev: docker compose up --build --wait agent
     docker: true
     description: AI agent API with Mastra, Claude, tool approvals, guardrails, and evals
@@ -73,6 +80,7 @@ starters:
     type: starter
     kind: spa
     language: typescript
+    install: pnpm install
     dev: pnpm dev:mock
     docker: false
     description: React SPA with Vite, TanStack Router and Query, shadcn/ui, and cookie sessions

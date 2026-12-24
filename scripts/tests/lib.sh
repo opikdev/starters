@@ -54,7 +54,7 @@ write_catalog() {
       echo "    repo: https://github.com/opikdev/$name"
       echo '    version: null'
       if [[ $name == *-starter ]]; then
-        printf '    %s\n' 'type: starter' "kind: ${name%%-*}" 'language: typescript' 'dev: pnpm dev' 'docker: false'
+        printf '    %s\n' 'type: starter' "kind: ${name%%-*}" 'language: typescript' 'install: pnpm install' 'dev: pnpm dev' 'docker: false'
       else
         echo '    type: addon'
       fi
