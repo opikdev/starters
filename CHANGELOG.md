@@ -6,7 +6,7 @@ All notable changes to this repo are recorded here. The format follows [Keep a C
 
 ### Added
 
-- `monorepo-react-hono-starter` v0.1.0 in the catalog.
+- `monorepo-react-hono-starter` v0.1.1 in the catalog.
 - `site-astro-starter` v0.1.0 in the catalog.
 - `install` for each starter in `catalog.yaml`: the command that installs packages in a new copy of a project. The `Starters` workflow runs it and fails if it changes any files. See [Catalog format](docs/catalog.md).
 - `fullstack-nextjs-starter` v0.1.0 in the catalog.

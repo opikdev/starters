@@ -26,7 +26,7 @@ starters:
     description: Website with a blog in Astro, with Markdown, SEO, and no JavaScript by default
   - name: monorepo-react-hono-starter
     repo: https://github.com/opikdev/monorepo-react-hono-starter
-    version: v0.1.0
+    version: v0.1.1
     type: starter
     kind: monorepo
     language: typescript
