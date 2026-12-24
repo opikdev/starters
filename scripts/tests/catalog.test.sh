@@ -36,6 +36,100 @@ starters:
     repo: https://github.com/opikdev/api-hono-starter
     version: null
     type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
+    docker: false
+    description: A test entry for the catalog
+YAML
+
+expect_valid 'a preview image' <<'YAML'
+starters:
+  - name: api-hono-starter
+    repo: https://github.com/opikdev/api-hono-starter
+    version: v1.0.0
+    type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
+    docker: false
+    preview: https://example.com/shot.png
+    description: A test entry for the catalog
+YAML
+
+expect_invalid 'a kind that is not in the name' 'must be the start of the name' <<'YAML'
+starters:
+  - name: api-hono-starter
+    repo: https://github.com/opikdev/api-hono-starter
+    version: v1.0.0
+    type: starter
+    kind: spa
+    language: typescript
+    dev: pnpm dev
+    docker: false
+    description: A test entry for the catalog
+YAML
+
+expect_invalid 'an unknown language' 'must be typescript, python, or go' <<'YAML'
+starters:
+  - name: api-hono-starter
+    repo: https://github.com/opikdev/api-hono-starter
+    version: v1.0.0
+    type: starter
+    kind: api
+    language: blood
+    dev: pnpm dev
+    docker: false
+    description: A test entry for the catalog
+YAML
+
+expect_invalid 'a missing dev command' 'dev must be one command' <<'YAML'
+starters:
+  - name: api-hono-starter
+    repo: https://github.com/opikdev/api-hono-starter
+    version: v1.0.0
+    type: starter
+    kind: api
+    language: typescript
+    dev: null
+    docker: false
+    description: A test entry for the catalog
+YAML
+
+expect_invalid 'a docker value that is not a boolean' 'docker must be true or false' <<'YAML'
+starters:
+  - name: api-hono-starter
+    repo: https://github.com/opikdev/api-hono-starter
+    version: v1.0.0
+    type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
+    docker: sometimes
+    description: A test entry for the catalog
+YAML
+
+expect_invalid 'a preview that is not an https image' 'must be an https link' <<'YAML'
+starters:
+  - name: api-hono-starter
+    repo: https://github.com/opikdev/api-hono-starter
+    version: v1.0.0
+    type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
+    docker: false
+    preview: http://example.com/shot.png
+    description: A test entry for the catalog
+YAML
+
+expect_invalid 'starter fields on an add-on' 'only for starters' <<'YAML'
+starters:
+  - name: agent-harness
+    repo: https://github.com/opikdev/agent-harness
+    version: v1.0.0
+    type: addon
+    dev: pnpm dev
     description: A test entry for the catalog
 YAML
 
@@ -90,6 +184,10 @@ starters:
     repo: https://github.com/opikdev/other-starter
     version: null
     type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
+    docker: false
     description: A test entry for the catalog
 YAML
 
@@ -98,6 +196,10 @@ starters:
   - name: api-hono-starter
     version: null
     type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
+    docker: false
     description: A test entry for the catalog
 YAML
 
@@ -107,6 +209,10 @@ starters:
     repo: https://github.com/opikdev/api-hono-starter
     version: main
     type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
+    docker: false
     description: A test entry for the catalog
 YAML
 
@@ -172,6 +278,10 @@ starters:
     repo: https://github.com/opikdev/api-x-starter
     version: null
     type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
+    docker: false
     description: A starter used in this test
 tools:
   - name: api-x-starter

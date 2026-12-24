@@ -9,6 +9,10 @@ starters:
     repo: https://github.com/opikdev/api-demo-starter
     version: null
     type: starter
+    kind: api
+    language: typescript
+    dev: pnpm dev
+    docker: false
     description: A demo starter for this test
 YAML
 printf '# Demo\n\n<!-- starters:start -->\n<!-- starters:end -->\n\n## Next\n' >"$workspace/README.md"
