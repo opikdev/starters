@@ -28,6 +28,7 @@ All notable changes to this repo are recorded here. The format follows [Keep a C
 ### Changed
 
 - Pinned `fullstack-nextjs-starter` v0.1.1, which fixes a browser test that sometimes failed right after a save.
+- Pinned `monorepo-react-hono-starter` v0.2.0 and `fullstack-nextjs-starter` v0.2.0, which let people delete their account, and `saas-nextjs-starter` v0.1.1, which moves focus to the field after a wrong password.
 - Pinned `api-hono-starter` v0.7.0, `api-go-starter` v0.5.0, and `api-fastapi-starter` v0.5.0, which add account deletion. `mobile-expo-starter` can now use any of them as its API.
 - Pinned `api-hono-starter` v0.6.1. `pnpm dev` now starts its own Postgres, so working on the API no longer needs Docker.
 - Pinned the 2026-12-24 security releases: `api-hono-starter` v0.5.1, `api-go-starter` v0.4.1, `api-fastapi-starter` v0.4.2, `mcp-server-ts-starter` v0.4.2, `mcp-server-python-starter` v0.3.2, and `spa-react-starter` v0.1.1. They patch vulnerable images and dependencies, and scan the released image every week. The SPA also fixes saves that overwrote another device's edits, and cached notes shown to the next user.
