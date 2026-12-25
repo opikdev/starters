@@ -56,7 +56,7 @@ starters:
     description: React web app and Hono API in one repo, with shared types, Postgres, and auth
   - name: api-hono-starter
     repo: https://github.com/opikdev/api-hono-starter
-    version: v0.6.1
+    version: v0.7.0
     type: starter
     kind: api
     language: typescript
@@ -76,7 +76,7 @@ starters:
     description: MCP server in TypeScript with stdio, HTTP, OAuth, and tool tests
   - name: api-go-starter
     repo: https://github.com/opikdev/api-go-starter
-    version: v0.4.1
+    version: v0.5.0
     type: starter
     kind: api
     language: go
@@ -96,7 +96,7 @@ starters:
     description: MCP server in Python with stdio, HTTP, OAuth, and tool tests
   - name: api-fastapi-starter
     repo: https://github.com/opikdev/api-fastapi-starter
-    version: v0.4.2
+    version: v0.5.0
     type: starter
     kind: api
     language: python
