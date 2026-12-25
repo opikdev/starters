@@ -13,8 +13,8 @@ Each is a separate repo with its own CI and releases. Create a project from a st
 | Name | Type | Version | What you get |
 |---|---|---|---|
 | [agent-harness](https://github.com/opikdev/agent-harness) | addon | v0.3.0 | Project map, agent skills, and enforced checks for any repo |
-| [fullstack-nextjs-starter](https://github.com/opikdev/fullstack-nextjs-starter) | starter | v0.2.0 | Next.js app with accounts, Drizzle, Postgres, email, and shadcn/ui |
-| [saas-nextjs-starter](https://github.com/opikdev/saas-nextjs-starter) | starter | v0.1.1 | SaaS app in Next.js with accounts, teams, and Stripe subscriptions |
+| [fullstack-nextjs-starter](https://github.com/opikdev/fullstack-nextjs-starter) | starter | v0.2.1 | Next.js app with accounts, Drizzle, Postgres, email, and shadcn/ui |
+| [saas-nextjs-starter](https://github.com/opikdev/saas-nextjs-starter) | starter | v0.1.2 | SaaS app in Next.js with accounts, teams, and Stripe subscriptions |
 | [mobile-expo-starter](https://github.com/opikdev/mobile-expo-starter) | starter | v0.1.0 | iOS and Android app in Expo with accounts and a sample API |
 | [site-astro-starter](https://github.com/opikdev/site-astro-starter) | starter | v0.1.0 | Website with a blog in Astro, with Markdown, SEO, and no JavaScript by default |
 | [monorepo-react-hono-starter](https://github.com/opikdev/monorepo-react-hono-starter) | starter | v0.2.0 | React web app and Hono API in one repo, with shared types, Postgres, and auth |
