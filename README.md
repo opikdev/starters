@@ -18,11 +18,11 @@ Each is a separate repo with its own CI and releases. Create a project from a st
 | [mobile-expo-starter](https://github.com/opikdev/mobile-expo-starter) | starter | v0.1.0 | iOS and Android app in Expo with accounts and a sample API |
 | [site-astro-starter](https://github.com/opikdev/site-astro-starter) | starter | v0.1.0 | Website with a blog in Astro, with Markdown, SEO, and no JavaScript by default |
 | [monorepo-react-hono-starter](https://github.com/opikdev/monorepo-react-hono-starter) | starter | v0.1.1 | React web app and Hono API in one repo, with shared types, Postgres, and auth |
-| [api-hono-starter](https://github.com/opikdev/api-hono-starter) | starter | v0.6.1 | TypeScript API with Hono, Drizzle, Postgres, OpenAPI, and auth |
+| [api-hono-starter](https://github.com/opikdev/api-hono-starter) | starter | v0.7.0 | TypeScript API with Hono, Drizzle, Postgres, OpenAPI, and auth |
 | [mcp-server-ts-starter](https://github.com/opikdev/mcp-server-ts-starter) | starter | v0.4.2 | MCP server in TypeScript with stdio, HTTP, OAuth, and tool tests |
-| [api-go-starter](https://github.com/opikdev/api-go-starter) | starter | v0.4.1 | Go API with net/http, contract-first OpenAPI, sqlc, Postgres, and auth |
+| [api-go-starter](https://github.com/opikdev/api-go-starter) | starter | v0.5.0 | Go API with net/http, contract-first OpenAPI, sqlc, Postgres, and auth |
 | [mcp-server-python-starter](https://github.com/opikdev/mcp-server-python-starter) | starter | v0.3.2 | MCP server in Python with stdio, HTTP, OAuth, and tool tests |
-| [api-fastapi-starter](https://github.com/opikdev/api-fastapi-starter) | starter | v0.4.2 | Python API with FastAPI, SQLAlchemy, Postgres, background jobs, and auth |
+| [api-fastapi-starter](https://github.com/opikdev/api-fastapi-starter) | starter | v0.5.0 | Python API with FastAPI, SQLAlchemy, Postgres, background jobs, and auth |
 | [ai-agent-mastra-starter](https://github.com/opikdev/ai-agent-mastra-starter) | starter | v0.3.0 | AI agent API with Mastra, Claude, tool approvals, guardrails, and evals |
 | [spa-react-starter](https://github.com/opikdev/spa-react-starter) | starter | v0.1.1 | React SPA with Vite, TanStack Router and Query, shadcn/ui, and cookie sessions |
 <!-- starters:end -->
