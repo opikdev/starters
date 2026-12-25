@@ -116,7 +116,7 @@ starters:
     description: AI agent API with Mastra, Claude, tool approvals, guardrails, and evals
   - name: spa-react-starter
     repo: https://github.com/opikdev/spa-react-starter
-    version: v0.1.1
+    version: v0.2.0
     type: starter
     kind: spa
     language: typescript
