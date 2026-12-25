@@ -27,6 +27,7 @@ All notable changes to this repo are recorded here. The format follows [Keep a C
 
 ### Changed
 
+- Pinned `ai-agent-mastra-starter` v0.4.0, which runs with `pnpm dev` and no Docker, and keeps long chats working.
 - Pinned `fullstack-nextjs-starter` v0.1.1, which fixes a browser test that sometimes failed right after a save.
 - Pinned `fullstack-nextjs-starter` v0.2.1 and `saas-nextjs-starter` v0.1.2, where **Sign out** works before the page's scripts load.
 - Pinned `monorepo-react-hono-starter` v0.2.0 and `fullstack-nextjs-starter` v0.2.0, which let people delete their account, and `saas-nextjs-starter` v0.1.1, which moves focus to the field after a wrong password.
