@@ -6,7 +6,7 @@ starters:
     description: Project map, agent skills, and enforced checks for any repo
   - name: fullstack-nextjs-starter
     repo: https://github.com/opikdev/fullstack-nextjs-starter
-    version: v0.1.2
+    version: v0.2.0
     type: starter
     kind: fullstack
     language: typescript
@@ -16,7 +16,7 @@ starters:
     description: Next.js app with accounts, Drizzle, Postgres, email, and shadcn/ui
   - name: saas-nextjs-starter
     repo: https://github.com/opikdev/saas-nextjs-starter
-    version: v0.1.0
+    version: v0.1.1
     type: starter
     kind: saas
     language: typescript
@@ -46,7 +46,7 @@ starters:
     description: Website with a blog in Astro, with Markdown, SEO, and no JavaScript by default
   - name: monorepo-react-hono-starter
     repo: https://github.com/opikdev/monorepo-react-hono-starter
-    version: v0.1.1
+    version: v0.2.0
     type: starter
     kind: monorepo
     language: typescript
